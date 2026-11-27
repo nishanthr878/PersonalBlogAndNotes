@@ -6,7 +6,7 @@ tags:
   - leetcode
   - recursion
   - backtracking
-problem: Palindrome partitioning
+problem: Letter combinations of phone number
 difficulty: medium
 topics:
   - recursion
