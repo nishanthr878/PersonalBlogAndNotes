@@ -12,8 +12,8 @@ topics:
   - threads
   - concurrency
 language: java, python
-time: 
-space: 
+time: N A
+space: N A
 sourceUrl: https://leetcode.com/problems/print-in-order/description/
 draft: false
 ---
